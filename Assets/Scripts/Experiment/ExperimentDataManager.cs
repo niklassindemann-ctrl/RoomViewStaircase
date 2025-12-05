@@ -509,9 +509,8 @@ namespace Experiment
         private string GetSaveFolderPath()
         {
             string basePath = Application.persistentDataPath;
-            string experimentFolder = Path.Combine(basePath, "ExperimentData");
-            string variantFolder = Path.Combine(experimentFolder, taskVariant.ToString());
-            return variantFolder;
+            string experimentFolder = Path.Combine(basePath, "RoomView_Staircase");
+            return experimentFolder;
         }
 
         private string GetViewMode()
